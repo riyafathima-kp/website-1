@@ -1,0 +1,260 @@
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-radius: 5px;
+  background: var(--color-bg);
+  margin-top: 0px;
+  box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.nav-bar {
+  flex-grow: 1;
+  display: flex;
+  justify-content: flex-end;
+  gap: 30px;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--color-text);
+  font-size: 24px;
+  padding: 10px;
+  border-radius: 8px;
+}
+.nav-bar a:hover {
+  background: #f7d0ee;
+}
+.hero {
+  min-height: 100vh;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.8%;
+
+  background: linear-gradient(135deg, #fff7f7 10%, #fcf4f9 55%, #f8ebf5 100%);
+  gap: 20px;
+}
+.hero-content {
+  flex: 1;
+}
+.hero-tag {
+  display: inline-block;
+  padding: 10px 18px;
+  margin-bottom: 25px;
+  border-radius: 10px;
+  background: #fad9f4;
+  color: var(--color-text);
+}
+.hero h1 {
+  font-size: 4rem;
+  line-height: 1.2;
+  color: var(--color-text);
+  margin-bottom: 4%;
+}
+.hero h2 {
+  font-size: 1.8rem;
+  font-weight: 400;
+  line-height: 1.8;
+  color: #6a4d43;
+  margin-bottom: 40px;
+  max-width: 600px;
+}
+.hero-btn {
+  display: inline-block;
+  padding: 18px 40px;
+  background: var(--color-primary);
+  color: white;
+  text-decoration: none;
+  border-radius: 20px;
+}
+
+.hero-image {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.hero-image img {
+  width: 100%;
+  max-width: 450px;
+  object-fit: contain;
+}
+p {
+  color: var(--color-text);
+}
+
+.article-section {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  max-width: 1200px;
+  margin: 20px 20px;
+}
+.blockquote-section {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  max-width: 1200px;
+  margin: 20px 20px;
+}
+
+.timeline {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 0;
+  position: relative;
+}
+.timeline::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 120px;
+  width: 4px;
+  background-color: #cbd5e1;
+}
+
+.contact-info {
+  margin: 20px auto;
+}
+.footer {
+  background: var(--primary-300);
+  color: var(--color-text);
+  padding: 60px 20px;
+  margin: 0px;
+}
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: space-between;
+}
+
+.footer-column {
+  flex: 1;
+  min-width: 200px;
+}
+.footer-column h3,
+.brand h2 {
+  margin-bottom: 15px;
+}
+.footer-column ul {
+  list-style: none;
+}
+.footer-column li {
+  margin-bottom: 10px;
+}
+.footer-column a {
+  text-decoration: none;
+  color: var(--color-primary);
+  margin-top: 15px;
+}
+.footer-column a:hover {
+  color: white;
+}
+.social-icons {
+  display: flex;
+  gap: 10px;
+  margin-top: 25px;
+}
+
+.footer-bottom {
+  border-top: 1px solid #555;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: auto;
+}
+
+.legal-links {
+  display: flex;
+  gap: 20px;
+}
+
+.legal-links a {
+  text-decoration: none;
+  color: var(--color-primary);
+}
+.legal-links a:hover {
+  color: white;
+}
+
+@media (max-width: 900px) {
+  .footer-column {
+    flex: 0 0 calc(50% - 15px);
+  }
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 80px 8%;
+  }
+  .hero h1 {
+    font-size: 3.6rem;
+  }
+  .hero h2 {
+    margin: auto;
+    margin: 20px;
+  }
+  .logo-writing {
+    display: none;
+  }
+  .about-intro{
+    font-size: 2.5;
+  }
+  .mission blockquote{
+    font-size: 1.2rem;
+  }
+}
+@media (max-width: 768px) {
+  .footer-column {
+    flex: 1 1 100%;
+  }
+  .footer-container {
+    flex-direction: column;
+  }
+  .footer-bottom {
+    flex-direction: column;
+  }
+  .hero h1 {
+    font-size: 2.8rem;
+  }
+  .hero h2 {
+    margin: auto;
+    margin: 20px;
+  }
+  .about-intro h1{
+    font-size: 2rem;
+  }
+  .mission blockquote{
+    font-size: 1rem;
+  }
+}
+@media (max-width: 480px) {
+  .footer-column {
+    flex: 1 1 100%;
+  }
+  .footer-container {
+    flex-direction: column;
+  }
+  .footer-bottom {
+    flex-direction: column;
+  }
+  .hero h1 {
+    font-size: 1.8rem;
+  }
+  .hero h2 {
+    margin: auto;
+    margin: 20px;
+  }
+  .about-intro h1{
+    font-size: 1.5rem;
+  }
+  .mission blockquote{
+    font-size: 0.8rem;
+  }
+}

@@ -1,0 +1,17 @@
+.about-intro {
+  
+  margin: 0 auto 80px;
+  text-align: center;
+}
+.about-intro h1 {
+  margin-bottom: 20px;
+}
+.about-intro p{
+    font-size: 1.2rem;
+    line-height: 1.8;
+    font-weight: 500;
+}
+.timeline{
+    position:relative;
+    max-width: 900px;
+}

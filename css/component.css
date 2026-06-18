@@ -1,0 +1,75 @@
+.article-card {
+  background-color: var(--primary-100);
+  padding: 20px;
+  border: 1px solid var(--primary-400);
+  border-radius: 8px;
+}
+.article-card p {
+  text-align: justify;
+  margin-top: 10px;
+}
+.blockquote-card {
+  background-color: var(--primary-100);
+  padding: 20px;
+  border: 1px solid var(--primary-400);
+  border-radius: 8px;
+  flex: 1 1 280px;
+}
+.blockquote-card blockquote {
+  text-align: justify;
+}
+
+.blockquote-card p {
+  text-align: right;
+  margin-top: 10px;
+}
+.contact-info a {
+  text-decoration: none;
+  cursor: pointer;
+}
+.timeline-group {
+  display: grid;
+  grid-template-columns: 100px 1fr;
+  gap: 40px;
+  margin-bottom: 30px;
+  position: relative;
+}
+
+.timeline dt {
+  font-weight: bold;
+  color: var(--color-primary);
+  text-align: right;
+  padding-top: 10px;
+  margin: 0;
+}
+
+.timeline dd {
+  margin: 0;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  color: var(--color-primary);
+}
+.timeline-group::after {
+  content: "";
+  position: absolute;
+  left: 118px;
+  top: 14px;
+  width: 8px;
+  height: 8px;
+  background-color: var(--color-primary);
+  border-radius: 50%;
+  box-shadow: 0 0 0 4px #ffffff;
+}
+.mission blockquote{
+  font-size: 1.4rem;
+  font-style: italic;
+  margin-top: 10px;
+  color: var(--color-text);
+  background: var(--color-secondary)
+  padding 50px;
+  border-left: 5px solid var(--color-accent);
+  text-align: center;
+  margin: 50px auto;
+}
