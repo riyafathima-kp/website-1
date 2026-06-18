@@ -8,6 +8,21 @@
   text-align: justify;
   margin-top: 10px;
 }
+.article-card ul{
+  margin-left: 30px;
+  margin-bottom: 10px;
+}
+.article-card li{
+  margin-top: 5px;
+}
+.article-card a{
+  text-decoration: none;
+  margin-top: 10px;
+  color: var(--color-secondary);
+}
+.article-card a:hover{
+  color: #8e99f8;
+}
 .blockquote-card {
   background-color: var(--primary-100);
   padding: 20px;
@@ -62,14 +77,44 @@
   border-radius: 50%;
   box-shadow: 0 0 0 4px #ffffff;
 }
-.mission blockquote{
+.mission blockquote {
   font-size: 1.4rem;
   font-style: italic;
   margin-top: 10px;
   color: var(--color-text);
-  background: var(--color-secondary)
-  padding 50px;
+  background: var(--color-secondary) padding 50px;
   border-left: 5px solid var(--color-accent);
   text-align: center;
   margin: 50px auto;
+}
+th,
+tr,
+td {
+  border: 1px solid #44312b;
+  padding: 8px;
+  text-align: center;
+}
+th:nth-child(3),
+td:nth-child(3n) {
+  background: #fff3cd;
+}
+.cta text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.cta form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.cta input {
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+
+.cta button {
+  padding: 10px;
+  background: var(--color-primary);
+  color: var(--color-bg);
 }
