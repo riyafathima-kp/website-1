@@ -72,6 +72,9 @@ nav a {
   text-decoration: none;
   border-radius: 20px;
 }
+.hero-btn:hover{
+   background: var(--primary-400);
+}
 
 .hero-image {
   flex: 1;
@@ -138,6 +141,42 @@ table {
   padding: 30px;
   border-radius: 10px;
   margin-top: 20px;
+}
+
+.filter-row {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 40px;
+}
+
+.filter-row a {
+  text-decoration: none;
+  background: #8b5e3c;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 25px;
+  transition: 0.3s;
+}
+
+.filter-row a:hover {
+  background: #c07b53;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+  margin-bottom: 30px;
+}
+.contact-form{
+    max-width:700px;
+    margin:auto;
+    background:#fff;
+    padding:3rem;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
 }
 
 .footer {
@@ -229,6 +268,9 @@ table {
   .services-intro h1{
     font-size: 2.5rem;
   }
+  .team-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
 }
 @media (max-width: 768px) {
   .footer-column {
@@ -258,6 +300,9 @@ table {
   }
   .cta {
     grid-template-columns: 1fr;
+  }
+  .team-grid {
+    grid-template-columns: repeat(2, 1fr);
   }
 }
 @media (max-width: 480px) {
@@ -289,5 +334,8 @@ table {
   .cta {
     grid-template-columns: 1fr;
     padding: 20px;
+  }
+  .team-grid {
+    grid-template-columns: 1fr;
   }
 }
