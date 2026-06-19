@@ -1,0 +1,65 @@
+.about-intro {
+  margin: 0 auto 80px;
+  text-align: center;
+}
+.about-intro h1 {
+  margin-bottom: 20px;
+}
+.about-intro p {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  font-weight: 500;
+}
+.services-intro {
+  margin: 0 auto 80px;
+  text-align: center;
+}
+.services-intro h1 {
+  margin-bottom: 20px;
+}
+.services-intro p {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  font-weight: 500;
+}
+.team-intro {
+  text-align: center;
+  margin-bottom: 30px;
+}
+.team-intro h1 {
+  margin-bottom: 20px;
+}
+.team-intro p {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  font-weight: 500;
+}
+.contact-intro {
+  text-align: center;
+  margin-bottom: 30px;
+}
+.contact-intro h1 {
+  margin-bottom: 20px;
+}
+.contact-intro p {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  font-weight: 500;
+}
+@keyframes fadeInPage {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+main {
+  animation: fadeInPage 0.5s ease-in-out forwards;
+}
+@media (prefers-reduced-motion: reduce) {
+  main {
+    animation: none;
+    opacity: 1;
+  }
+}
